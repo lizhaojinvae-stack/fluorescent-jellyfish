@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>荧光水母海域</title>
+    <link rel="preconnect" href="https://cdn.jsdelivr.net" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="stage">
+      <video id="camera" playsinline muted></video>
+      <canvas id="scene" aria-label="荧光水母互动海域"></canvas>
+      <section class="hud" aria-live="polite">
+        <div>
+          <span class="status-dot" id="statusDot"></span>
+          <span id="statusText">正在准备摄像头和手势捕捉</span>
+        </div>
+        <button id="cameraButton" type="button">开启摄像头</button>
+      </section>
+      <div class="hint">手靠近水母会惊动它们；横向拂动会带起海流。</div>
+    </main>
+
+    <script src="https://cdn.jsdelivr.net/npm/@mediapipe/hands/hands.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@mediapipe/camera_utils/camera_utils.js"></script>
+    <script type="module" src="app.js"></script>
+  </body>
+</html>
